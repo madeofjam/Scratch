@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T14:31:12.377358+00:00",
-  "total": 63,
+  "last_updated": "2026-12-28T17:44:40.113414+00:00",
+  "total": 60,
   "new_today": 0,
   "jobs": [
     {
@@ -267,7 +267,7 @@
       "salary_min": 260000,
       "salary_max": 260000,
       "created": "2026-12-20T17:19:09Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012650932?se=jlebJwIC8hG9T98GgRMdPQ&utm_medium=api&utm_source=5cebfbfa&v=45E882B82D445828208B1593473D8C0DB8B521AB",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012650932?utm_medium=api&utm_source=5cebfbfa",
       "description": "Global IT Transformation Director. Outside IR35. 6-12 months c\u00a31000pd Contract: Initial 6 months Location: Predominantly remote, with 20-30% travel to the Netherlands and Switzerland Start: Immediate / short notice preferred Organisation: Global manufacturing and consumer-focused business The opportunity: A complex multinational organisation is seeking an experienced Global IT Transformation Direc",
       "category": "IT Jobs",
       "matched_keywords": [],
@@ -433,22 +433,6 @@
       "matched_keywords": [],
       "match_score": 0,
       "first_seen": "2026-12-15",
-      "is_new": false
-    },
-    {
-      "id": "6001527010",
-      "title": "Business Development Director - Financial Services",
-      "company": "Robert Walters",
-      "location": "London, UK",
-      "salary_min": 130000,
-      "salary_max": 150000,
-      "created": "2026-12-12T18:18:50Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001527010?se=Amr6IwIC8hG-z5EzRmd3Gw&utm_medium=api&utm_source=5cebfbfa&v=949E42F62AB814B079C654893EACFFEBB17438EF",
-      "description": "Our client is an established, international fintech business that has built its own financial software for more than 35 years. Banks, wealth managers, asset managers, family offices and hedge funds rely on its platforms to run their operations front to back. The portfolio spans investment and wealth management, custody, core and digital banking, treasury and risk management, and now governed AI. o",
-      "category": "Sales Jobs",
-      "matched_keywords": [],
-      "match_score": 0,
-      "first_seen": "2026-12-22",
       "is_new": false
     },
     {
@@ -827,7 +811,7 @@
       "salary_min": 234000,
       "salary_max": 260000,
       "created": "2026-12-02T13:44:37Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986331344?se=tg_HJQIC8hGZYdK6z4Ms1g&utm_medium=api&utm_source=5cebfbfa&v=D15ED7AF8CCAF9448864171C4F8B46823640B789",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986331344?se=LuJ5V-YC8hGZYdK6z4Ms1g&utm_medium=api&utm_source=5cebfbfa&v=D15ED7AF8CCAF9448864171C4F8B46823640B789",
       "description": "Interim Head of IT London, hybrid 6-month initial contract Up to \u00a31,000 per day (inside IR35) Our client is looking for an Interim Head of IT to lead the full IT function across a growing business. You'll manage the IT team and its technology partners, set priorities for the function and oversee IT operations, architecture and cyber security. Key responsibilities Lead the IT team and oversee day-t",
       "category": "IT Jobs",
       "matched_keywords": [],
@@ -875,7 +859,7 @@
       "salary_min": 100000,
       "salary_max": 170000,
       "created": "2026-12-01T17:34:48Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984983656?se=FBjQJAIC8hG9T98GgRMdPQ&utm_medium=api&utm_source=5cebfbfa&v=2B59CCAEB50D4E26AF6184CFF8A4ECDF7A5E7392",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984983656?se=WoO8VuYC8hGU-PGEtRKXVQ&utm_medium=api&utm_source=5cebfbfa&v=2B59CCAEB50D4E26AF6184CFF8A4ECDF7A5E7392",
       "description": "Job Title: Head of Product & Engineering, AI Lab Company: 167 Solutions Location: Hybrid (UK ONLY) Salary: \u00a3100,000 to \u00a3170,000 Contract Type: Perm Experience Level: Minimum 8 years' experience Start Date: ASAP About 167Solutions: 167Solutions is a specialist technology recruitment partner, connecting talented professionals with organisations delivering innovative and business-critical technology ",
       "category": "IT Jobs",
       "matched_keywords": [],
@@ -993,38 +977,6 @@
       "matched_keywords": [],
       "match_score": 0,
       "first_seen": "2026-11-30",
-      "is_new": false
-    },
-    {
-      "id": "5980235783",
-      "title": "Director, Marketing Technology",
-      "company": "Life360",
-      "location": "UK",
-      "salary_min": 156000,
-      "salary_max": 231000,
-      "created": "2026-11-27T02:59:52Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5980235783?utm_medium=api&utm_source=5cebfbfa",
-      "description": "The team works in a remote-first environment with over 500 employees, building an AI-native company. What you will do Manage tools, data infrastructure, and technical capabilities for personalized marketing Build the MarTech stack through strategic build-vs-buy decisions Represent marketing requirements to company-wide ML platforms Own infrastructure decisions for the marketing technology function",
-      "category": "IT Jobs",
-      "matched_keywords": [],
-      "match_score": 0,
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "reed-57619474",
-      "title": "Head of Software Delivery (SC Clearance REQUIRED)",
-      "company": "Hays Specialist Recruitment Limited",
-      "location": "TA11AA",
-      "salary_min": 700.0,
-      "salary_max": 750.0,
-      "created": "2026-11-27T00:00:00Z",
-      "url": "https://www.reed.co.uk/jobs/head-of-software-delivery-sc-clearance-required/57619474",
-      "description": "750 per day (Inside IR35)12-Month Contract | Hybrid Taunton - Typically 3 Days Per Week On Site Active SC Clearance Mandatory You must currently hold ACTIVE SC clearance. Candidates without active SC clearance cannot be considered. Your new company Digital products. Data platforms. Live technology services. Multidisciplinary teams. Competing priorities. One Delivery Management function bringing it",
-      "category": "",
-      "matched_keywords": [],
-      "match_score": 0,
-      "first_seen": "2026-11-27",
       "is_new": false
     }
   ]
